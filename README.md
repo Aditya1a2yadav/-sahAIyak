@@ -13,7 +13,7 @@ A conversational AI assistant for mental health assessment that analyzes both te
 
 ### Team Name:  Cloud 9
 - Akhand Singh (2201CS11) [@akhandsinghjr](https://github.com/akhandsinghjr)
-- Aditya Chauhan (2201CS07) [@AdityaChauhan-07](https://github.com/AdityaChauhan-07)
+- Aditya Yadav (2201CS08) [@Aditya1a2yadav](https://github.com/Aditya1a2yadav)
 ---
 
 ### Problem Statement:
